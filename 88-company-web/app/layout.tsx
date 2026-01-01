@@ -1,18 +1,12 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 import MetaPixel from "@/components/MetaPixel";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
-
 export const metadata: Metadata = {
   title: "88",
-  description: "예비창업자를 위한 최저가 토털 솔루션",
-  keywords: "예비창업자를 위한 최저가 토털 솔루션",
+  description: "예비/초기 창업자를 위한 최저가 토털 솔루션",
+  keywords: "예비/초기 창업자를 위한 최저가 토털 솔루션",
   authors: [{ name: "88 Company" }],
   icons: {
     icon: "/88_logo_circle.png",
@@ -20,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "에이티에잇 컴퍼니",
-    description: "예비창업자를 위한 최저가 토털 솔루션",
+    description: "예비/초기 창업자를 위한 최저가 토털 솔루션",
     url: "https://www.88-company.com",
     siteName: "88 Company",
     images: [
@@ -37,7 +31,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "에이티에잇 컴퍼니",
-    description: "예비창업자를 위한 최저가 토털 솔루션",
+    description: "예비/초기 창업자를 위한 최저가 토털 솔루션",
     images: ["/og-image.png"],
   },
   robots: {
@@ -62,7 +56,7 @@ export default function RootLayout({
     <html lang="ko" className="dark">
       <head />
       <body
-        className={`${inter.variable} font-sans antialiased h-screen overflow-hidden bg-background`}
+        className="font-sans antialiased h-screen overflow-hidden bg-background"
       >
         <MetaPixel />
         <GoogleAnalytics />

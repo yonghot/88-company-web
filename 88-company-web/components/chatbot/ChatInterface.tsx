@@ -293,7 +293,7 @@ export function ChatInterface() {
     return (
       <div className="flex h-screen items-center justify-center bg-gray-50 dark:bg-gray-900">
         <div className="text-center">
-          <Sparkles className="w-12 h-12 mx-auto mb-4 text-purple-600 animate-pulse" />
+          <Sparkles className="w-12 h-12 mx-auto mb-4 text-[#00E5DB] animate-pulse" />
           <p className="text-gray-600 dark:text-gray-400">
             {isLoading ? '로딩 중...' : '질문을 불러올 수 없습니다.'}
           </p>
@@ -322,9 +322,9 @@ export function ChatInterface() {
           {isTyping && (
             <div className="flex items-center space-x-2 text-gray-500 dark:text-gray-400">
               <div className="flex space-x-1">
-                <div className="w-2 h-2 bg-gray-400 dark:bg-gray-600 rounded-full animate-bounce" style={{ animationDelay: '0ms' }}></div>
-                <div className="w-2 h-2 bg-gray-400 dark:bg-gray-600 rounded-full animate-bounce" style={{ animationDelay: '150ms' }}></div>
-                <div className="w-2 h-2 bg-gray-400 dark:bg-gray-600 rounded-full animate-bounce" style={{ animationDelay: '300ms' }}></div>
+                <div className="w-2 h-2 bg-[#00E5DB] rounded-full animate-bounce" style={{ animationDelay: '0ms' }}></div>
+                <div className="w-2 h-2 bg-[#00E5DB] rounded-full animate-bounce" style={{ animationDelay: '150ms' }}></div>
+                <div className="w-2 h-2 bg-[#00E5DB] rounded-full animate-bounce" style={{ animationDelay: '300ms' }}></div>
               </div>
               <span className="text-xs sm:text-sm">입력 중...</span>
             </div>
